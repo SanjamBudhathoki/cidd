@@ -347,3 +347,5 @@ If the folder is empty, check the Actions logs for errors in the "Copy build fil
 | `EC2_HOST` | `54.x.x.x` | EC2 console → Public IPv4 |
 | `EC2_USER` | `ubuntu` | Default for Ubuntu AMI |
 | `EC2_SSH_KEY` | Contents of `.pem` file | `cat your-key.pem` on your machine |
+#   C i C d _ D E V O P S  
+ 
